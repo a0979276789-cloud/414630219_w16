@@ -1,0 +1,148 @@
+body {
+  margin: 0;
+  font-family: "標楷體","Microsoft JhengHei", Arial, sans-serif;
+  color: #333;
+  background-color: #f5f5f5;
+}
+
+/* 導覽列 */
+nav {
+  background: #222;
+  color: white;
+  padding: 15px 30px;
+	display: flex;         
+  align-items: center;    
+  justify-content: center;
+  height: 60px;           
+}
+
+/* Hero */
+.hero {
+  background-image: url("images/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text {
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 35px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Section */
+.section {
+  padding: 50px 10%;
+  background: white;
+}
+
+.section.gray {
+  background: #f0f0f0;
+}
+
+.section h2 {
+  border-left: 6px solid #94B0E3;
+  padding-left: 10px;
+  margin-bottom: 20px;
+}
+
+/* 卡片 */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  flex: 1;
+  min-width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* 表格 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+}
+
+th {
+  background: #eee;
+  width: 30%;
+}
+
+/* 流程 */
+.timeline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.timeline li {
+  padding: 10px 0;
+  border-bottom: 1px solid #A1D4EA;
+}
+
+/* 下載 */
+.download a {
+  display: inline-block;
+  margin-right: 15px;
+  padding: 12px 20px;
+  background: #7D97ED;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* 卡片容器 */
+    .cards-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap; /* 小螢幕自動換行 */
+    }
+
+    /* 卡片外觀 */
+    .card {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      flex: 1 1 200px; /* 每張卡片最小200px */
+      max-width: 250px; /* 最大寬度 */
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* 卡片圖片 */
+    .card-img {
+      width: 120px; /* 縮小圖片 */
+      height: auto; /* 高度自動保持比例 */
+      margin: 0 auto 10px;
+      display: block;
+      border-radius: 5px;
+    }
+
